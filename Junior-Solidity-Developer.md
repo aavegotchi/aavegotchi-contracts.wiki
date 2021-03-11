@@ -1,4 +1,4 @@
-Pixelcraft Studios wants to work with a junior-level Solidity developer to help us with Aavegotchi contracts.
+[Pixelcraft Studios](https://www.linkedin.com/company/pixelcraft-studios/mycompany/) wants to work with a junior-level Solidity developer to help us with Aavegotchi contracts.
 
 We are looking to work with someone full time, about 40 hours a week.
 
