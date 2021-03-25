@@ -39,3 +39,4 @@ By joining, you'll be a part of a fun and fast growing team dedicated to realizi
 
 Learn about our game at https://wiki.aavegotchi.com/
 
+Contract Nick Mudge on Discord `mudgen#7418`
