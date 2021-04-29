@@ -20,7 +20,7 @@ Send your resume + Github to frens@aavegotchi.com! Or contact Coder Dan on Disco
 ## Benefits
 * Negotiable, competitive compensation (preferably paid in monthly crypto stable coin installments)
 * Native GHST token allocation based on successful milestones.
-* Equity potential in Pixelcraft Studios
+
 
 **About Aavegotchi**
 
