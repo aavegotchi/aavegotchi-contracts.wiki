@@ -13,7 +13,7 @@ We are looking for developers with these qualities:
 ## If you are:
 * Looking to join a fast-growing, fully-remote blockchain company at the frontier of NFT innovation
 * Interested in learning cutting edge frameworks like the Diamond Standard
-* Excited about the possibilities of NFTs and community-owned blockchain gaming
+* Excited about the possibilities of composable NFTs and community-owned blockchain gaming
 
 Send your resume + Github to frens@aavegotchi.com! Or contact Coder Dan on Discord via discord.gg/aavegotchi
 
