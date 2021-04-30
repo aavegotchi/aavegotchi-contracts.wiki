@@ -12,7 +12,7 @@ We are looking for developers with these qualities:
 
 ## If you are:
 * Looking to join a fast-growing, fully-remote blockchain company at the frontier of NFT innovation
-* Interested in learning cutting edge frameworks like the Diamond Standard
+* Interested in learning cutting edge frameworks like [EIP-2535 Diamonds](https://eips.ethereum.org/EIPS/eip-2535).
 * Excited about the possibilities of composable NFTs and community-owned blockchain gaming
 
 Send your resume + Github to frens@aavegotchi.com! Or contact Coder Dan on Discord via discord.gg/aavegotchi
