@@ -26,13 +26,13 @@ Send your resume + Github to frens@aavegotchi.com! Or contact Coder Dan on Disco
 If you recommend an individual that joins the team, we'll send you 2,000 GHST Tokens!
 
 
-**About Aavegotchi**
+## About Aavegotchi
 
 Aavegotchis are on-chain collectible ghosts staked with Aave’s interest-generating tokens.
 
 Compete for player rewards by earning XP, leveling up, and increasing the rarity of your Aavegotchi fren. Owned by the community, Aavegotchi is governed by the AavegotchiDAO and the native eco-governance token GHST. Summon your first Aavegotchi today and join the future of DeFi-staked NFT avatars!
 
-**About Pixelcraft Studios:**
+## About Pixelcraft Studios:
 * Based in Singapore
 * Fully distributed, remote team
 * Well-funded by DAO and product revenue
