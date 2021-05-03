@@ -21,6 +21,10 @@ Send your resume + Github to frens@aavegotchi.com! Or contact Coder Dan on Disco
 * Negotiable, competitive compensation (preferably paid in monthly crypto stable coin installments)
 * Native GHST token allocation based on successful milestones.
 
+## Bounty 
+
+If you recommend an individual that joins the team, we'll send you 2,000 GHST Tokens!
+
 
 **About Aavegotchi**
 
