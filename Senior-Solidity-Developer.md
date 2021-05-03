@@ -32,7 +32,7 @@ Aavegotchis are on-chain collectible ghosts staked with Aave’s interest-genera
 
 Compete for player rewards by earning XP, leveling up, and increasing the rarity of your Aavegotchi fren. Owned by the community, Aavegotchi is governed by the AavegotchiDAO and the native eco-governance token GHST. Summon your first Aavegotchi today and join the future of DeFi-staked NFT avatars!
 
-## About Pixelcraft Studios:
+## About Pixelcraft Studios
 * Based in Singapore
 * Fully distributed, remote team
 * Well-funded by DAO and product revenue
