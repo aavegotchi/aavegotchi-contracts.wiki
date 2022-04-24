@@ -10,6 +10,7 @@ In this role you will regularly review and/or test smart contracts and other sof
 You will keep up to date with the latest software security practices and apply them to current and future software that we use.
 
 ## If you are:
+* Someone who likes to secure software
 * Looking to join a fast-growing, fully-remote blockchain company at the frontier of NFT innovation
 * Interested in learning cutting edge frameworks like [EIP-2535 Diamonds](https://eips.ethereum.org/EIPS/eip-2535).
 * Excited about the possibilities of composable NFTs and community-owned blockchain gaming
